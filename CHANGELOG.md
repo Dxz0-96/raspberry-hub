@@ -6,6 +6,13 @@ All notable changes to this project. From 2.0.0 on, entries are written by
 [Semantic Versioning](https://semver.org/). How to upgrade, and what changes between major versions:
 [docs/upgrading.md](docs/upgrading.md).
 
+## [2.3.1](https://github.com/Dxz0-96/raspberry-hub/compare/v2.3.0...v2.3.1) (2026-12-06)
+
+
+### Dependencies and build
+
+* **deps:** Bump the npm-minor-and-patch group in /hub with 4 updates ([#61](https://github.com/Dxz0-96/raspberry-hub/issues/61)) ([2d17cf8](https://github.com/Dxz0-96/raspberry-hub/commit/2d17cf8f518ca58314c44cdf4add0cb33d4e6ece))
+
 ## [2.3.0](https://github.com/Dxz0-96/raspberry-hub/compare/v2.2.2...v2.3.0) (2026-11-25)
 
 
